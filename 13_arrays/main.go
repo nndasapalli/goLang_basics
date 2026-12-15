@@ -2,7 +2,9 @@ package main
 
 import "fmt"
 
+// main demonstrates fixed-size arrays, indexing, iteration, and array literals.
 func main() {
+	// The array length is part of its type; its elements start at their zero values.
 	var numbers [5]int // Declare an array of integers with a size of 5
 
 	// Assign values to the array
@@ -35,7 +37,7 @@ func main() {
 		fmt.Printf("%s", names[i]+" ")
 	}
 
-	// Array literals
+	// An array literal initializes all five elements at once.
 	numbers2 := [5]int{1, 2, 3, 4, 5}
 	fmt.Println("Array elements:", numbers2)
 	fmt.Println("Length of numbers2:", len(numbers2))

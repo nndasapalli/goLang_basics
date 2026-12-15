@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+// main selects a grade by checking score thresholds from highest to lowest.
 func main() {
 	score := 72
 
